@@ -38,7 +38,7 @@
 <tbody>
 <tr><td nowrap>快跑API</td><td nowrap><a href="https://kuaipao.ai/register?aff=tOJg">注册链接</a></td><td></td><td>Claude / GPT / Glm / Deepseek 等130+个模型</td><td>注册无限制</td></tr>
 <tr><td nowrap>COCO API</td><td nowrap><a href="https://api.cocoapi.top/sign-up?aff=6Th2">注册链接</a></td><td>注册送 ¥0.5，每日签到获取免费额度</td><td>422 个模型，Claude 全系 / GPT / Gemini / DeepSeek·Qwen·GLM 等国模 / Grok / Kimi，另有图像、视频、语音</td><td>注册无限制</td></tr>
-<tr><td nowrap>Any Router</td><td nowrap><a href="https://anyrouter.top/register?aff=pG9m">注册链接</a></td><td>完全免费，新用户注册赠 $100，签到送 $25</td><td>10个模型（主要为Claude）</td><td>Linux Do信任等级需≥<strong>2</strong>方可注册</td></tr>
+<tr><td nowrap>Any Router</td><td nowrap><a href="https://anyrouter.top/register?aff=pG9m">注册链接</a></td><td>完全免费，新用户注册赠 $100，签到送 $25</td><td>18个模型（主要为Claude）</td><td>Linux Do信任等级需≥<strong>2</strong>方可注册</td></tr>
 <tr><td nowrap>可萌中转站</td><td nowrap><a href="https://api456.me/sign-up?aff=76S3">注册链接</a></td><td>每日签到获取免费额度</td><td>Claude / GPT / Glm / Deepseek / Gemini / qwen 等42个模型</td><td>注册无限制</td></tr>
 <tr><td nowrap>CM-API-公益站</td><td nowrap><a href="https://api.chengmo.cc.cd/sign-up?aff=lz0Q">注册链接</a></td><td>每日签到获取免费额度</td><td>Claude / GPT / Glm / Deepseek 等101个模型</td><td>注册无限制</td></tr>
 <tr><td nowrap>BER分公益站</td><td nowrap><a href="https://ai.berf1.cn/sign-up?aff=RQvt">注册链接</a></td><td>每日签到获取免费额度</td><td>GPT / Deepseek 等3个模型</td><td>注册无限制</td></tr>
