@@ -53,6 +53,8 @@
 <tr><td nowrap>TeapotRouter</td><td nowrap><a href="https://teapotrouter.com/register">注册链接</a></td><td>注册一次性送 40,000 站内积分</td><td>Claude 全系 / GPT 全系</td><td><strong>付费中转站<strong>，无每日签到、无长期免费模型</td></tr>
 <tr><td nowrap>YisamaAPI</td><td nowrap><a href="https://api.yisama.asia">注册链接</a></td><td>每日全站共享的免费 Token 额度</td><td> GPT、Claude、Gemini、DeepSeek、Qwen、Kimi、GLM、MiniMax 等模型</td><td>共享额度先到先得，当日用完即止，并非每位用户独享固定日额度，也不是全站所有模型永久免费</td></tr>
 <tr><td nowrap>Helstare</td><td nowrap><a href="https://api.star-mc.top/register?aff=NL7Q692PGMP2">注册链接</a></td><td>每日签到获取免费额度，Free 分组40+个模型免费调用</td><td>DeepSeek / Claude / GPT / Gemini / Grok / GLM / Kimi / Qwen / MiMo 等 300+ 个模型；免费分组含 DeepSeek V4.1 Flash、GPT-6 Luna、GLM-5.3-Flash、Kimi K3.1 Pro、MiniMax-M3.1-Flash、Nemotron-3-Ultra 等</td><td>注册无限制</td></tr>
+<tr><td nowrap>熙数API</td><td nowrap><a href="https://www.xishuapi.com/register?aff=H66G6ZZ3ZR6B">注册链接</a></td><td>注册送￥5，每日签到获取￥1免费额度</td><td>GPT / Claude / Grok / DeepSeek / Kimi / GLM / MiniMax 等40+个模型；免费模型 gpt-6-luna、gpt-5.6-terra、gpt-5.6-luna</td><td>注册无限制</td></tr>
+<tr><td nowrap>Impact Relay</td><td nowrap><a href="https://impact-relay.com">注册链接</a></td><td>7 个免费模型，无签到</td><td>GPT / Claude / Gemini / Grok / DeepSeek / Qwen 等40+个模型；免费模型 deepseek-v4.1-flash-free、qwen3.8-27b-free、gemma-4-26b-free、nemotron-3.5-super-vl-free、mimo-v2.6-flash-free、hy4-flash-free、beam-1-free</td><td>注册无限制，付费中转站，仅带 -free 后缀的模型免费</td></tr>
 </tbody>
 </table>
 
