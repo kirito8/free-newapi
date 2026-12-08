@@ -15,7 +15,7 @@
 2. **公益站 / 中转站存在风险**：社区维护的中转站可能存在「掺水」「跑路」「降级」风险，**请勿传入个人隐私、客户数据或敏感内容**，更不要绑定主账号、不要充值大额资金。
 3. **本清单仅供学习、研究与个人实验用途**，使用过程中请遵守各平台服务条款与当地法律法规。
 
-> 📅 本清单核验时间：**2026-10-13**。欢迎提 Issue / PR 更新失效信息。也欢迎提供未收录的公益站点~
+> 📅 本清单核验时间：**2026-12-08**。欢迎提 Issue 更新失效信息。也欢迎提供未收录的公益站点~
 
 ---
 
@@ -33,25 +33,30 @@
 ## 一、公益中转站
 
 
-| 名称 | 地址 | 免费额度 | 覆盖模型 | 备注 |
-| --- | --- | --- | --- | --- |
-| Any Router | https://anyrouter.top/register?aff=pG9m | 完全免费，新用户注册赠 $100，签到送 $25 | 10+ 模型（主要为Claude） | Linux Do信任等级需≥2方可注册 |
-| Agent Router | https://agentrouter.org/register?aff=jnrM | 完全免费，新用户注册赠 $100，签到送 $25 | Claude / GPT / Glm / Deepseek | github注册满5年可注册 |
-| 维云模型开放平台 | https://vsllm.cc/i/z2IN | 每日任务获取免费额度 | Claude / GPT / Glm / Deepseek 等69个模型 | 注册无限制 |
-| CM-API-公益站 | https://api.chengmo.cc.cd/sign-up?aff=lz0Q | 每日签到获取免费额度 | Claude / GPT / Glm / Deepseek 等46个模型 | 注册无限制 |
-| ZeroCat | https://zero.cat/sign-up?aff=esyf | 每日签到获取免费额度 | Claude / GPT / Glm / Deepseek / xAI / Gemini 等40个模型 |  |
-| Huan API | https://ai.huan666.de/sign-up?aff=npLD | 每日签到获取免费额度 | Claude / XAI / MOONSHOT / Deepseek 等17个模型 |  |
-| 可萌中转站 | https://api456.me/register?aff=76S3 | 每日签到获取免费额度 | Claude / GPT / Glm / Deepseek / Gemini / qwen 等29个模型 | 注册无限制 |
-| Token能量站 | https://factory.pub/sign-up?aff=6oZK | 每日签到获取免费额度 | Claude / GPT / Glm / Deepseek 等20个模型 | 目前只支持yaohuo和github注册 |
-| 快跑API | https://kuaipao.ai/register?aff=tOJg | 每日签到获取免费额度 | Claude / GPT / Glm / Deepseek 等100+个模型 |  |
-| PM-API | https://xn--wnup5g6so4wn.de5.net/sign-up?aff=9b8a | 完全免费，无签到 | Claude / GPT / Glm / Deepseek 等240个模型 |  |
-| Pomelo | https://api.67.si/sign-up?aff=zpBO | 每日签到获取免费额度 | xAI / GPT / Glm / Deepseek 等17个模型 |  |
-| BER分公益站 | https://ai.berf1.cn/sign-up?aff=RQvt | 每日签到获取免费额度 | Glm / Deepseek 等4个模型 |  |
-| hkai | https://share.hkai25.top/sign-up?aff=0qe8 | 每日签到获取免费额度 | xAI / minimax / Glm / Deepseek 等10个模型 |  |
-| 糯喵喵のAI驿站 | https://ai.yangwj.me/sign-up?aff=gs6u | 每日签到获取免费额度 | xAI / GPT / Glm / Deepseek 等47个模型 |  |
-| onomeo | https://onomeo.com/?ref=AC-U4P69Q | 免费用量按次数给：17 个免费模型，每个账号每 5 小时 30 次，不用签到、没有站内积分；网页画图每个账号每天 10 张，免费；注册不用绑卡；付费可选（5 美元起充，余额以美元显示、不过期，按量用于 Claude、GPT 等大模型和 DeepSeek 编程专线），不付费也能用免费模型 | 一个 OpenAI 格式密钥可调 17 个免费模型（DeepSeek V4 Flash / GLM / Gemini Flash / Codestral 等），另有按量付费的大模型（Claude / GPT / Gemini Pro 等 13 个）和 DeepSeek 编程专线 | 个人小站，限制严格：每个密钥每分钟 12 次；每个账号每 5 小时 30 次（长消息按长度折成几次），付款后 35 天内放宽到 90 次；全站免费次数共用一份总量，人多时可能暂时用完；大模型和编程专线按量付费，仅向充过值的账号开放；经邀请链接注册并在两个不同日期使用后，邀请双方的免费次数提高到每 5 小时 45 次（7 天）；免费模型走各家模型服务商自己的免费档，很多上游可能拿提示词训练（每个模型页有注明）。公测中，不保证所有功能都能正常使用，正在大量收集用户反馈，欢迎提交 |
-| BlockRun | https://blockrun.ai | 完全免费，无签到 | 英伟达 等7个模型 |  |
-| NovAI (AI API Pro) | https://aiapi-pro.com/register?utm_source=free_newapi | 注册送 $2（无需信用卡）+ 5 个永久免费无限模型：glm-4.7-flash、glm-4.6v-flash、glm-4.1v-thinking-flash、cogview-3-flash、cogvideox-flash | 英伟达 等7个模型 | 119 个中国前沿模型（DeepSeek/Qwen/GLM/Kimi/Seedance/MiniMax/混元/CogVideo）聚合在一个 OpenAI 兼容端点；0% 平台加价；海外无需中国手机号/支付宝 |
+<table>
+<thead><tr><th width="14%" nowrap>名称</th><th width="9%" nowrap>地址</th><th width="25%">免费额度</th><th width="24%">覆盖模型</th><th width="28%">备注</th></tr></thead>
+<tbody>
+<tr><td nowrap>快跑API</td><td nowrap><a href="https://kuaipao.ai/register?aff=tOJg">注册链接</a></td><td></td><td>Claude / GPT / Glm / Deepseek 等130+个模型</td><td>注册无限制</td></tr>
+<tr><td nowrap>COCO API</td><td nowrap><a href="https://api.cocoapi.top/sign-up?aff=6Th2">注册链接</a></td><td>注册送 ¥0.5，每日签到获取免费额度</td><td>380 个模型，Claude 全系 / GPT / Gemini / DeepSeek·Qwen·GLM 等国模 / Grok / Kimi，另有图像、视频、语音</td><td>注册无限制</td></tr>
+<tr><td nowrap>Any Router</td><td nowrap><a href="https://anyrouter.top/register?aff=pG9m">注册链接</a></td><td>完全免费，新用户注册赠 $100，签到送 $25</td><td>18个模型（主要为Claude）</td><td>Linux Do信任等级需≥<strong>2</strong>方可注册</td></tr>
+<tr><td nowrap>可萌中转站</td><td nowrap><a href="https://api456.me/sign-up?aff=76S3">注册链接</a></td><td>每日签到获取免费额度</td><td>Claude / GPT / Glm / Deepseek / Gemini / qwen 等42个模型</td><td>注册无限制</td></tr>
+<tr><td nowrap>CM-API-公益站</td><td nowrap><a href="https://api.chengmo.cc.cd/sign-up?aff=lz0Q">注册链接</a></td><td>每日签到获取免费额度</td><td>Claude / GPT / Glm / Deepseek 等166个模型</td><td>注册无限制</td></tr>
+<tr><td nowrap>BER分公益站</td><td nowrap><a href="https://ai.berf1.cn/sign-up?aff=RQvt">注册链接</a></td><td>每日签到获取免费额度</td><td>GPT / Deepseek 等1个模型</td><td>注册无限制</td></tr>
+<tr><td nowrap>PM-API</td><td nowrap><a href="https://pmcat.top/#/register?aff=9b8a">注册链接</a></td><td>完全免费，无签到</td><td>Claude / GPT / Glm / Deepseek 等75个模型</td><td>Linux Do信任等级需≥<strong>1</strong>方可注册</td></tr>
+<tr><td nowrap>月城公益站</td><td nowrap><a href="https://52ccl.net/sign-up?aff=doOn">注册链接</a></td><td>每日签到获取免费额度</td><td>xAI / GPT / Glm / Deepseek 等66个模型</td><td>Linux Do信任等级需≥<strong>1</strong>方可注册</td></tr>
+<tr><td nowrap>Pomelo</td><td nowrap><a href="https://api.67.si/sign-up?aff=zpBO">注册链接</a></td><td>每日签到获取免费额度</td><td>xAI / GPT / qwen 等13个模型</td><td>Linux Do信任等级需≥<strong>1</strong>方可注册</td></tr>
+<tr><td nowrap>hkai</td><td nowrap><a href="https://share.hkai25.top/sign-up?aff=0qe8">注册链接</a></td><td>每日签到获取免费额度</td><td>deepseek-v4.1-flash 2个模型</td><td>Linux Do信任等级需≥<strong>1</strong>方可注册</td></tr>
+<tr><td nowrap>Huan API</td><td nowrap><a href="https://ai.huan666.de/sign-up?aff=npLD">注册链接</a></td><td>每日签到获取免费额度</td><td>Claude / Glm / Deepseek 4个模型</td><td>Linux Do信任等级需≥<strong>2</strong>方可注册</td></tr>
+<tr><td nowrap>42 API</td><td nowrap><a href="https://api.42x.shop/sign-up?aff=hwB0">注册链接</a></td><td>每日签到获取免费额度</td><td>xAI / GPT / Glm / Deepseek 等157个模型</td><td>Linux Do信任等级需≥<strong>2</strong>方可注册</td></tr>
+<tr><td nowrap>BlockRun</td><td nowrap><a href="https://blockrun.ai">注册链接</a></td><td>完全免费，无签到</td><td>英伟达 等9个免费模型</td><td></td></tr>
+<tr><td nowrap>NovAI (AI API Pro)</td><td nowrap><a href="https://aiapi-pro.com/register?utm_source=free_newapi">注册链接</a></td><td>注册送 $2（无需信用卡）</td><td>100+ 个模型（DeepSeek/&#8203;Qwen/&#8203;GLM/&#8203;Kimi/&#8203;Seedance/&#8203;MiniMax/&#8203;混元/&#8203;CogVideo）</td><td>5 个永久免费模型（从未充值的账号：免费模型每天 10 次、每分钟 5 次）</td></tr>
+<tr><td nowrap>TeapotRouter</td><td nowrap><a href="https://teapotrouter.com/register">注册链接</a></td><td>注册一次性送 40,000 站内积分</td><td>Claude 全系 / GPT 全系</td><td><strong>付费中转站<strong>，无每日签到、无长期免费模型</td></tr>
+<tr><td nowrap>YisamaAPI</td><td nowrap><a href="https://api.yisama.asia">注册链接</a></td><td>每日全站共享的免费 Token 额度</td><td> GPT、Claude、Gemini、DeepSeek、Qwen、Kimi、GLM、MiniMax 等模型</td><td>共享额度先到先得，当日用完即止，并非每位用户独享固定日额度，也不是全站所有模型永久免费</td></tr>
+<tr><td nowrap>Helstare</td><td nowrap><a href="https://api.star-mc.top/register?aff=NL7Q692PGMP2">注册链接</a></td><td>每日签到获取免费额度，Free 分组40+个模型免费调用</td><td>DeepSeek / Claude / GPT / Gemini / Grok / GLM / Kimi / Qwen / MiMo 等 300+ 个模型</td><td>注册无限制，免费分组含 DeepSeek V4.1 Flash、GPT-6 Luna、GLM-5.3-Flash、Kimi K3.1 Pro、MiniMax-M3.1-Flash、Nemotron-3-Ultra 等</td></tr>
+<tr><td nowrap>熙数API</td><td nowrap><a href="https://www.xishuapi.com/register?aff=H66G6ZZ3ZR6B">注册链接</a></td><td>注册送￥5，每日签到获取￥1免费额度</td><td>GPT / Claude / Grok / DeepSeek / Kimi / GLM / MiniMax 等40+个模型</td><td>注册无限制，免费模型 gpt-6-luna、gpt-5.6-terra、gpt-5.6-luna</td></tr>
+<tr><td nowrap>Impact Relay</td><td nowrap><a href="https://impact-relay.com">注册链接</a></td><td>7 个免费模型，无签到</td><td>GPT / Claude / Gemini / Grok / DeepSeek / Qwen 等40+个模型</td><td>注册无限制，付费中转站，仅带 -free 后缀的模型免费</td></tr>
+</tbody>
+</table>
 
 
 ---
@@ -64,27 +69,27 @@
 | 平台 | 地址 | 免费额度 | 亮点 |
 | --- | --- | --- | --- |
 | 智谱 BigModel | `https://open.bigmodel.cn` | 免费：GLM-4.7-Flash（200K 上下文）、GLM-4.5-Flash、GLM-4-Flash-250414；另有免费视觉 GLM-4.6V-Flash/GLM-4V-Flash、CogView-3-Flash | 中文代码能力强 |
-| 美团 LongCat | `https://longcat.chat/platform` | LongCat-2.5-Preview/LongCat-2.0（1M 上下文、128K 输出） | Token 资源包 + 活动赠送额度 |
+| 美团 LongCat | `https://longcat.chat/platform` | LongCat-2.5（1M 上下文、256K 输出） | Token 资源包 + 活动赠送额度 |
 | 硅基流动 SiliconFlow | `https://cloud.siliconflow.cn` | 部分模型永久免费 + 新户赠额 | 国内直连海外模型，OpenAI 兼容 |
-| 阿里云百炼 | `https://bailian.aliyun.com` | 新人额度按模型发放，通常每个模型 100 万 Token，有效期 90 天 | 千问全系，长上下文 |
+| 阿里云百炼 | `https://bailian.aliyun.com` | 新人额度按模型发放，通常每个模型 100 万 Token，有效期 90 天 | 千问全系，长上下文，需先实名认证 |
 | 百度千帆 | `https://qianfan.cloud.baidu.com` | 注册+实名认证送 20 元代金券，全平台无门槛，有效期 1 个月 | 多模态覆盖 |
 | 火山方舟（豆包） | 火山引擎 | Managed Agents 首开赠 30 小时运行时 + 500 次 web_search（有效期 2 年）；联网资源每月 2 万次免费 | 推理成本极低 |
-| 商汤日日新 | `https://platform.sensenova.cn` | 公测期通用积分池与 Flash-Lite 专属池各提供 6 万积分/滚动 5 小时 和 60 万积分/滚动周 | OpenAI 兼容，支持 20 个 Key |
+| 商汤日日新 | `https://platform.sensenova.cn` | 公测期通用积分池与 Flash-Lite 专属池各提供 12 万积分/滚动 5 小时 和 120 万积分/滚动周 | OpenAI 兼容，支持 20 个 Key |
 | 魔搭社区 ModelScope | `https://modelscope.cn` | 魔棒（Magicube）兑换：轻量 ~0.5/次、标准 ~1/次、旗舰 ~2/次；并发按负载动态限流 | 3000+ 模型，适合横评。需绑定阿里云账号并实名 |
+| AMD Radeon Cloud | `https://developer.amd.com.cn/login?source=bjOVsdlfc` | 每天 1 积分（注册 14 天内每天 5 积分），北京时间 0 点重置；免费：DeepSeek-V4.1-Flash、DeepSeek-V4-Flash、GLM-5.3-Flash、MiMo-V2.6-Flash、Qwen3.8-27B、Gemma-4-31B-IT、MiniCPM 系列等 12 个 | AMD 官方，OpenAI 兼容 |
 
 ### 海外平台
 
 | 平台 | 地址 | 免费额度 | 亮点 |
 | --- | --- | --- | --- |
 | Google Gemini AI Studio | `https://aistudio.google.com` | Gemini 3.8 Flash 免费用 | 免费额度慷慨，多模态强 |
-| OpenRouter | `https://openrouter.ai` | 20+ 免费模型（搜索 `free`） | 免费模型另有每日请求上限（未充值较低，累计充值后提高） |
+| OpenRouter | `https://openrouter.ai` | 10+ 免费模型（搜索 `free`） | 免费模型另有每日请求上限（未充值较低，累计充值后提高） |
 | NVIDIA NIM | `https://build.nvidia.com` | 无额度限制，100+ 模型 | 模型免费可原型调用，但免费层是速率限制（多数模型约 40 RPM），无按 token 计费、无需信用卡 |
 | Groq | `https://groq.com` | 免费 tier | 极低延迟 |
 | SambaNova | `https://sambanova.ai` | 免费 tier | 额度很小：20 RPM / 20 RPD / 20 万 TPD 每模型 |
-| Cerebras | `https://cerebras.ai` | 按量付费 + 起始 $5 免费额度 | 推理速度极快 |
+| Cerebras | `https://cerebras.ai` | 按量付费 + $5 促销额度，需绑卡，激活后 30 天有效 | 推理速度极快 |
 | Cohere | `https://cohere.com` | Trial 1000 次/月 | 仅小模型 |
 | Cloudflare Workers AI | `https://developers.cloudflare.com` | 免费 tier，Workers Free 每天 10,000 Neurons | 边缘推理 |
-| HuggingFace | `https://huggingface.co` | 免费用户每月 $0.10 credits | 模型生态最全 |
 
 ---
 
