@@ -54,8 +54,8 @@
 <tr><td nowrap>YisamaAPI</td><td nowrap><a href="https://api.yisama.asia">注册链接</a></td><td>每日全站共享的免费 Token 额度</td><td> GPT、Claude、Gemini、DeepSeek、Qwen、Kimi、GLM、MiniMax 等模型</td><td>共享额度先到先得，当日用完即止，并非每位用户独享固定日额度，也不是全站所有模型永久免费</td></tr>
 <tr><td nowrap>熙数API</td><td nowrap><a href="https://www.xishuapi.com/register?aff=H66G6ZZ3ZR6B">注册链接</a></td><td>注册送￥5，每日签到获取￥1免费额度</td><td>GPT / Claude / Grok / DeepSeek / Kimi / GLM / MiniMax 等40+个模型</td><td>注册无限制，免费模型 gpt-6-luna、gpt-5.6-terra、gpt-5.6-luna</td></tr>
 <tr><td nowrap>Impact Relay</td><td nowrap><a href="https://impact-relay.com">注册链接</a></td><td>7 个免费模型，无签到</td><td>GPT / Claude / Gemini / Grok / DeepSeek / Qwen 等40+个模型</td><td>注册无限制，付费中转站，仅带 -free 后缀的模型免费</td></tr>
-<tr><td nowrap>AI Callbox</td><td nowrap><a href="https://aicallbox.top/#/register?aff_code=OhXR">注册链接</a></td><td>注册送￥5，每日签到获取¥0.5–1免费额度</td><td>Claude 全系 / GPT / Gemini / Grok / DeepSeek / GLM / Kimi / Qwen / MiniMax</td><td>注册无限制</td></tr>
-<tr><td nowrap>LightCanvas AI</td><td nowrap><a href="https://lightcanvasai.com">官网链接</a></td><td>免费生图 API</td><td>Z-Image-Turbo</td><td>每个已验证邮箱或使用 Google 登录的账号每天 10 张标准图</td></tr>
+<tr><td nowrap>AI Callbox</td><td nowrap><a href="https://aicallbox.top/#/register?aff_code=ma5M">注册链接</a></td><td>注册送￥5，每日签到获取¥0.5–1免费额度</td><td>Claude 全系 / GPT / Gemini / Grok / DeepSeek / GLM / Kimi / Qwen / MiniMax</td><td>注册无限制</td></tr>
+<tr><td nowrap>LightCanvas AI</td><td nowrap><a href="https://lightcanvasai.com">注册链接</a></td><td>免费生图 API</td><td>Z-Image-Turbo</td><td>每个已验证邮箱或使用 Google 登录的账号每天 10 张标准图</td></tr>
 </tbody>
 </table>
 
